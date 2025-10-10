@@ -1,0 +1,26 @@
+{
+  "name": "ceylontransit-api-simulator",
+  "version": "1.0.0",
+  "description": "Sri Lanka NTC Bus Tracking API Student Id : COBSCCOMPY4231P-021 Coventry ID : 14381780",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IshanKM/CeylonTransit-API-Simulator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IshanKM/CeylonTransit-API-Simulator/issues"
+  },
+  "homepage": "https://github.com/IshanKM/CeylonTransit-API-Simulator#readme",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3"
+  }
+}
